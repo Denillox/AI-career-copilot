@@ -10,7 +10,7 @@ The application provides a two-column layout where users can seamlessly upload t
 
 ### 2. Deep Match Analysis & Insights
 Once analyzed, the app outputs a structured evaluation directly below, showcasing the calculated match percentage, key strengths, identified skill gaps, and custom interview advice.
-![AI Match Analysis Output](results/AnalysisResult.jpg)
+![AI Match Analysis Output](results/AnalysisResult.png)
 
 ## Key Features
 
